@@ -14,7 +14,7 @@ I develop computer vision applications for scientists to study animal behaviour.
 
 I also want to understand how AI can best serve research, so I have been:
 - 👩‍💻 developing a [Claude plugin for software dev for research](https://github.com/sfmig/rse-plugins). This included developing a human-in-the-loop PR review skill, to iterate with an agent on a PR review using [difit](https://github.com/yoshiko-pg/difit).
-- ⚗️ developing a **Claude plugin for data science template**, that can adapt to different datasets, inspired in the [IBL AI agent](https://github.com/int-brain-lab/ibl-ai-agent).
+- ⚗️ developing a [Claude plugin for data science template](https://github.com/neuroinformatics-unit/datasci-assistant-template), that can adapt to different datasets, inspired in the [IBL AI agent](https://github.com/int-brain-lab/ibl-ai-agent).
 - ⚖️ exploring PRs and issue triage with decision models ([vLLM's d3](https://recipes.vllm.ai/vllm-sr/d3)) 
 
 
@@ -24,7 +24,7 @@ More generally, I am very keen on the idea of **local LLMs for enhanced data pri
 
 ### Open source
 I really like the creativity and freedom of the open source world:
-* ☀️**GSoC**: I co-led the participation of the Neuroinformatics Unit in Google Summer of Code, for 2025 and 2026, which has been a[ fantastic experience](https://neuroinformatics.dev/blog/gsoc_2026_movement_edit_widget.html).
+* ☀️**GSoC**: I co-led the participation of the Neuroinformatics Unit in Google Summer of Code, for 2025 and 2026. Mentoring for GSoC has been a [fantastic experience](https://neuroinformatics.dev/blog/gsoc_2026_movement_edit_widget.html).
 * **¡❤️ñ!** [Charlas RSE en español](https://charlas-rse-espanol.github.io/): I co-organise a monthly seminar about research software engineering in Spanish, for which I was awarded a fellowship by the [Institute of Research Software](https://www.software.ac.uk/) in 2026 and through which I have gotten in touch with such amazing folks!
 * 🧸🤖**Cute Robots Only**: with my supersmart friend Moira Shooter, we are learning about robotics with a hard cuteness criteria. Currently working on adding [microduck](https://github.com/mshooter/microduck_academy) to [Robotics Academy](https://github.com/JdeRobot/RoboticsAcademy) 🦆 (and we have our eyes on [Sprout](https://github.com/Fauna-Robotics/fauna-lab) 🌱)
 
